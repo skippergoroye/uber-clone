@@ -12,3 +12,7 @@
 
 4. Using ESLint and Prettier
    https://docs.expo.dev/guides/using-eslint/
+
+5. Introduction to Expo Router
+   https://docs.expo.dev/router/introduction/
+   https://docs.expo.dev/router/basics/core-concepts/
